@@ -39,7 +39,6 @@
       # Run SvelteKit development server
       settings.processes.svelte-dev = {
         command = "pnpm run dev";
-        working_dir = "$PRJ_ROOT";
         depends_on."pg1".condition = "process_healthy";
         environment = {
           PGHOST = "localhost";
