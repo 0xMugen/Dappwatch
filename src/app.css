@@ -1,1 +1,50 @@
+/* Custom font imports - must come first */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
 @import 'tailwindcss';
+
+@theme {
+	/* Primary colors - Green/Teal theme (distinct from L2BEAT) */
+	--color-primary-50: #ecfdf5;
+	--color-primary-100: #d1fae5;
+	--color-primary-200: #a7f3d0;
+	--color-primary-300: #6ee7b7;
+	--color-primary-400: #34d399;
+	--color-primary-500: #10b981;
+	--color-primary-600: #059669;
+	--color-primary-700: #047857;
+	--color-primary-800: #065f46;
+	--color-primary-900: #064e3b;
+
+	/* Stage colors */
+	--color-stage-0: #ef4444; /* Red - Fully offchain */
+	--color-stage-1: #f59e0b; /* Amber - Onchain with dependencies */
+	--color-stage-2: #10b981; /* Green - Fully decentralized */
+
+	/* Semantic colors */
+	--color-success: #10b981;
+	--color-warning: #f59e0b;
+	--color-error: #ef4444;
+	--color-info: #3b82f6;
+}
+
+/* Base styles */
+* {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	font-family: 'Inter', system-ui, -apple-system, sans-serif;
+	line-height: 1.5;
+}
+
+code,
+pre,
+.font-mono {
+	font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}

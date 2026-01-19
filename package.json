@@ -11,7 +11,8 @@
 		"check": "NODE_OPTIONS=--max-old-space-size=4096 svelte-kit sync && NODE_OPTIONS=--max-old-space-size=4096 svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"format": "prettier --write .",
-		"lint": "NODE_OPTIONS=--max-old-space-size=4096 prettier --check . && NODE_OPTIONS=--max-old-space-size=4096 eslint --cache --cache-location .eslintcache --ext .ts,.js,.svelte src"
+		"lint": "NODE_OPTIONS=--max-old-space-size=4096 prettier --check . && NODE_OPTIONS=--max-old-space-size=4096 eslint --cache --cache-location .eslintcache --ext .ts,.js,.svelte src",
+		"migrate": "node scripts/migrate.js"
 	},
 	"devDependencies": {
 		"@eslint/compat": "^1.2.5",
